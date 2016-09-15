@@ -1,12 +1,17 @@
 Welcome to the Mashup wiki!
 This is the tutorial lab assignment-3.
+
 I have created a mashup of pixabay api (Web Service) and clarifai api (Knowledge Service).
+
 1. We first log into the page add credentials and then continue to the mash up page or by using the OAuth 2.0 
    application we can log in through facebook and then continue to mashup page.
+
 2. What my application does is first of all it presents us with a search field in where we can
    enter our results and using the Pixabay api along with client id and client secret provided
    we get the image reference of our search result.
+
 3. Then we get the url of our image result and post that in another text field and then using clarifai
    api we get the tags describing what is in the image as follows.
+
 4. After we are done with the service we can log out of the mash up page.
 
