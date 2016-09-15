@@ -16,16 +16,20 @@ I have created a mashup of pixabay api (Web Service) and clarifai api (Knowledge
 4. After we are done with the service we can log out of the mash up page.
 This is the Login page!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot1.PNG?raw=true)
-This is the 
+This is logging in with Facebook using OAuth2.0 Api!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot2.PNG?raw=true)
+This is redirect of login to mashup page on success of facebook login!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot3.PNG?raw=true)
+This is the home page of my mashup page!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot8.PNG?raw=true)
+This is about writing the required information in the text fields and getting the output accordingly!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot4.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot5.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot6.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/scshot7.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/UI%20BEFORE.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/UI%20AFTER.PNG?raw=true)
+These are the wireframes for my mashup application!!
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/Log%20in%20Page.png?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/Log%20in%20Page%20with%20fb.png?raw=true)
 ![](https://github.com/BorusuMeenakshi/Mashup/blob/master/Documentation/Log%20in%20Page%20with%20fb.png?raw=true)
